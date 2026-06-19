@@ -27,6 +27,10 @@ Keep the templates short. A runbook that is easy to use during stress is more va
 - Keep evidence close to the change: logs, dashboards, commit SHA, PR, ticket, deploy ID.
 - Review runbooks after incidents and failed deploys.
 
+## About Seshnova
+
+These templates are maintained by [Seshnova](https://www.seshnova.com), a UK telecoms software company building modern voice, billing, and operational platforms.
+
 ## License
 
 MIT. Use these templates freely in commercial and internal projects.
